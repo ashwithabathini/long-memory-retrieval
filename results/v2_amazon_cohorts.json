@@ -1,0 +1,10 @@
+{
+  "primary_min_history": 20,
+  "primary_n_users": 709,
+  "n_users_ge21": 709,
+  "n_users_ge11": 2716,
+  "n_users_total": 22269,
+  "n_items": 12086,
+  "secondary_min_history": 10,
+  "secondary_n_users": 2716
+}

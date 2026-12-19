@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results/v1_records.csv
+results/v1_run.log
+results/v2_*_records*.csv
+results/v2_*.log
+results/*_ckpt.pt
+data/
+*.zip

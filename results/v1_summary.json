@@ -1,0 +1,35 @@
+{
+  "dataset": "MovieLens 1M, positives rating>=4, temporal leave-last-out",
+  "n_users": 5084,
+  "min_history": 20,
+  "budgets": [
+    20,
+    50,
+    100,
+    200
+  ],
+  "headline_b50_recall10": {
+    "hybrid_topk": 0.07022029897718332,
+    "lastn": 0.05920535011801731,
+    "topk": 0.07277734067663258,
+    "hybrid_mmr": 0.07022029897718332
+  },
+  "hybrid_topk_minus_lastn_b50": {
+    "mean_diff": 0.011014948859166011,
+    "ci95": [
+      0.006687647521636507,
+      0.015145554681353266
+    ],
+    "n_users": 5084
+  },
+  "history_len_stats": {
+    "min": 20,
+    "median": 73.0,
+    "max": 1434
+  },
+  "drift_tertile_cuts": [
+    0.0,
+    0.0
+  ],
+  "seed": 20261218
+}
