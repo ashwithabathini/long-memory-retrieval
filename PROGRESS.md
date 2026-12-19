@@ -3,7 +3,7 @@
 Paper: *When Does Retrieved Memory Help? Budgeted Hybrid Memory for Long-History Personalization*
 Authors: Ashwitha Bathini and Shajahan Mohammed (co-researchers)
 
-This log is the running record of the research. Detailed numbers live in the linked reports; this page is the timeline a reader (or a future PhD application) can scan in two minutes.
+This log is the running record of the research. Detailed numbers live in the linked reports; this page is the timeline a reader can scan in two minutes.
 
 ## 2026-12-18 — Week 1: first real-data results
 
@@ -28,6 +28,7 @@ This log is the running record of the research. Detailed numbers live in the lin
 - Repository published: https://github.com/ashwithabathini/long-memory-retrieval
 - Shajahan Mohammed invited as collaborator (Write access).
 - LinkedIn milestone post published: https://www.linkedin.com/feed/update/urn:li:share:7540134365817774081/ (chart attached, Shajahan mentioned and invited as post collaborator).
+- Framing corrected the same day: this is independent research, and the repo and post now say so plainly. We also re-checked the published text for originality: prior work is paraphrased and credited, reported numbers are labelled as reported, and the experiments, code, and writing are our own.
 
 ## In progress — Week 3: v3 robustness
 
@@ -39,4 +40,4 @@ This log is the running record of the research. Detailed numbers live in the lin
 
 - Workshop draft (4 pages) once v3 robustness checks land.
 - arXiv preprint after v3.
-- Workshop submission in 2027; PhD applications targeted for the Fall 2028 cycle.
+- Workshop submission in 2027.

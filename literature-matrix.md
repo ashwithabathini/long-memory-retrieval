@@ -1,7 +1,7 @@
 # Literature Matrix v1 — Long Memory First Paper
 
 **Paper:** *When Does Retrieved Memory Help? Budgeted Hybrid Memory for Long-History Personalization*
-**Authors:** Ashwitha Bathini and Shajahan Mohammed (co-researchers), PhD goal "PhD in personalized AI systems" (goal_fb6a3fff205b)
+**Authors:** Ashwitha Bathini and Shajahan Mohammed (co-researchers)
 **Prepared:** 2026-12-18
 **Claim under test:** Under a fixed context budget, hybrid recent + retrieved memory beats recency-only and retrieval-only memory above a history-length threshold, with MMR-style selection helping mainly in high-drift / seasonal regimes.
 **Synthetic rebuild that motivates the claim (labelled synthetic, not paper evidence):** retrieval AUC 0.7416 reading 200 events vs full history 0.7587 reading 2,000 at H=2000; MMR vs top-k regime-dependent; a recent block beside retrieved context mattered more than the MMR lambda.
@@ -99,12 +99,12 @@
 - **Full title:** LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory
 - **Authors:** Di Wu, Hongwei Wang, Wenhao Yu, Yuwei Zhang, Kai-Wei Chang, Dong Yu
 - **Year / venue:** 2025, ICLR 2025 (arXiv:2410.10813)
-- **Problem:** Chat assistants with memory components need evaluation of long-term memory across sustained user-assistant interactions, beyond single-session recall.
-- **Method:** Benchmark of 500 curated questions embedded in scalable chat histories, testing five abilities: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. Also proposes a three-stage memory design framework (indexing, retrieval, reading) with optimizations: session decomposition for value granularity, fact-augmented key expansion, and time-aware query expansion.
+- **Problem:** Memory in chat assistants is usually tested one session at a time. This benchmark asks a harder question: can an assistant still use what it learned after many sessions have piled up?
+- **Method:** The authors wrote 500 questions and buried each answer inside long, generated user-assistant conversations that can be stretched to different lengths. Every question targets one of five skills: pulling out a stated fact, reasoning across sessions, handling time, noticing when facts change, and knowing when to abstain. They also split memory design into indexing, retrieval, and reading stages, and test design choices at each stage, such as breaking histories into sessions, expanding keys with facts, and expanding queries with time cues.
 - **Dataset / benchmark:** LongMemEval_S at approximately 115k tokens per problem; LongMemEval_M with 500 sessions at approximately 1.5M tokens. Oracle setting uses only evidence sessions.
 - **Headline result as reported:** Long-context LLMs show a 30%–60% performance drop on LongMemEval_S versus oracle; state-of-the-art commercial systems achieved only 30%–70% accuracy in a much simpler setting. Example from the paper's table: GPT-4o oracle 0.870 vs LongMemEval_S 0.606 (30.3% drop).
 - **Limitation / gap:** It evaluates assistant memory QA, not recommendation. It shows long context alone degrades, but it does not study budgeted selection rules (top-k vs MMR vs hybrid recent+retrieved) as the independent variable, nor history-length thresholds for when memory helps.
-- **How Ashwitha's paper differs / builds on it:** LongMemEval is her planned secondary validation: if hybrid memory wins on recommendation data, testing whether the same selection pattern holds for assistant memory QA (accuracy by question type vs tokens read) bridges recsys and LLM-memory PhD labs. It also supplies the indexing/retrieval/reading vocabulary for her method section.
+- **How Ashwitha's paper differs / builds on it:** LongMemEval is her planned secondary validation: if hybrid memory wins on recommendation data, testing whether the same selection pattern holds for assistant memory QA (accuracy by question type vs tokens read) bridges recsys and LLM-memory research. It also supplies the indexing/retrieval/reading vocabulary for her method section.
 
 ## 9. LoCoMo
 

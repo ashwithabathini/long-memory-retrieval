@@ -4,7 +4,7 @@ Posting notes: tag Shajahan Mohammed as a real mention and add him as a post col
 
 ---
 
-Two weeks into building my PhD research, and the data just corrected our first headline. I love that this is how it works.
+Two weeks into this research project, and the data just corrected our first headline. I love that this is how it works.
 
 Shajahan Mohammed and I are studying a simple question: when a personalization system can only read a small part of your history, which part should it read?
 
@@ -20,8 +20,8 @@ That is now the paper: memory selection gains are ranker-dependent, and the dura
 
 Next: training the ranker on memory-selected inputs, seed checks, and a longer-history dataset. Then the workshop draft.
 
-Building toward a PhD in personalized AI systems, one honest experiment at a time.
+Independent research on personalized AI systems, one honest experiment at a time.
 
 Code, data protocol, and full results are public: https://github.com/ashwithabathini/long-memory-retrieval
 
-#MachineLearning #RecommenderSystems #Research #PhDJourney #Personalization
+#MachineLearning #RecommenderSystems #Research #IndependentResearch #Personalization

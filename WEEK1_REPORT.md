@@ -3,7 +3,7 @@
 Authors: Ashwitha Bathini and Shajahan Mohammed (co-researchers)
 
 ## What was done
-- PhD goal created: "PhD in personalized AI systems" (goal_fb6a3fff205b).
+- Research project started: independent research on memory and retrieval for personalized AI systems.
 - Literature matrix v1: 20 verified sources in `literature-matrix.md`. Gap confirmed: no prior work isolates memory selection at matched budgets with a fixed ranker.
 - Paper repo set up with claim, outline, code, tests (5/5 passing). Shajahan Mohammed added as co-researcher and co-author (her direction 2026-12-18: he is part of the research like her), including his engineering review and validation role.
 - v1 experiment run on real data: MovieLens 1M, 5,084 users with 20+ positive history events, temporal leave-last-out, full ranking over 3,883 items, SVD embeddings (dim 64) trained without test targets, fixed similarity ranker, budgets 20/50/100/200.

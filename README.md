@@ -1,6 +1,6 @@
 # When Does Retrieved Memory Help? Budgeted Hybrid Memory for Long-History Personalization
 
-A research paper project toward a PhD in personalized AI systems.
+An independent research project on memory and retrieval for personalized AI systems.
 
 **Authors:** Ashwitha Bathini and Shajahan Mohammed
 
@@ -47,6 +47,9 @@ MovieLens 1M, 5,084 users, full ranking. MMR (lambda 0.5) at budget 20 reaches R
 
 ## v2 results (2026-12-18, see WEEK2_REPORT.md)
 SASRec-style learned ranker (val Recall@10 0.2413 MovieLens) with identical memory selection, plus Amazon Beauty replication (primary n=709; secondary min-history-10 n=2,716). Headline: **memory-selection gains are strongly ranker-dependent.** On MovieLens the MMR edge over LastN collapses from +2.46pp (similarity ranker, B50) to +0.33pp [−0.20, +0.85] under SASRec, and the dilution curve reverses (MMR B20−B200 = −1.16pp [−1.89, −0.41]; larger memory wins, peaking at B100). No hybrid recent-block share (25/50/75%) dominates. What survives across rankers and datasets: efficiency (20-50 selected events match or beat full-history quality; MovieLens SASRec MMR B50 0.2325 vs full 0.2297) and selection quality at tight budgets (random memory collapses at B20 under SASRec, 0.1521 vs 0.2207). On Amazon, 20 MMR-selected events beat full history under both rankers (+1.41pp SASRec, +1.55pp sim); Amazon histories are short (median 28), so budgets >=50 saturate and the long-history threshold test is underpowered there. Caveat: the ranker is trained on contiguous histories and tested on selected subsets; memory-augmented training is the v3 robustness check.
+
+## Originality and attribution
+Everything in this repo is our own work: the experiments, code, tables, charts, and writing. Prior work is summarized in our own words in `literature-matrix.md`, with authors, venue, and arXiv or source links on every entry. Numbers taken from other papers are labelled "as reported" and credited to their authors; Meta's production figures are Meta's, not ours. No text is copied from the papers we cite.
 
 ## Honest limits of v1
 - MovieLens 1M is one dataset with movie-genre structure; Amazon Reviews scale-up is planned before any submission.

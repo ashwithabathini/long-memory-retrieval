@@ -70,7 +70,7 @@ Shajahan Mohammed is co-researcher and co-author on this paper alongside Ashwith
 - [ ] Write-up check: every number in any draft matches `results/v1_summary.json` or the CSVs; synthetic Meta rebuild numbers are never presented as paper evidence; limits section matches what v1 actually did.
 - [ ] Sign-off line for the repo: "Engineering review and validation: Shajahan Mohammed — code and architecture review, tests and reproducibility checks. v1 run reproduced on [date]."
 
-Two gaps I already see for his list: there is no test yet for the bootstrap pairing or for candidate exclusion in ranking. Adding those two tests is a good first task for him, and it strengthens the repo for PhD applications too.
+Two gaps I already see for his list: there is no test yet for the bootstrap pairing or for candidate exclusion in ranking. Adding those two tests is a good first task for him, and it strengthens the research too.
 
 ---
 
@@ -84,18 +84,18 @@ Under REFRAME, Week 3 moves up to Week 2 and the Amazon replication waits until 
 
 ---
 
-## 5. Professor fit starter list (verify before any contact)
+## 5. Researcher fit starter list (verify before any contact)
 
-Drawn from the literature matrix so every name connects to a paper already in your related work. US PhD labs first, since your current plan is a US Fall 2028 cycle. Affiliations and whether a lab is taking students change yearly, so treat this as a reading list to verify in Months 1-3, not a contact list yet. No outreach until the workshop draft exists; the roadmap's Month 4-6 timing stands.
+Drawn from the literature matrix so every name connects to a paper already in your related work. US research labs first. Affiliations and lab focus change yearly, so treat this as a reading list to verify in Months 1-3, not a contact list yet. No outreach until the workshop draft exists; the roadmap's Month 4-6 timing stands.
 
 - **Julian McAuley, UC San Diego** — SASRec's senior author; sequential recommendation and large-scale personalization. Your fixed-ranker allocation study speaks directly to his line of work. Read first: SASRec, then his recent LLM-for-recommendation work.
 - **Kai-Wei Chang, UCLA** — LongMemEval co-author; long-term memory evaluation for LLMs. Your regime analysis (when retrieved memory helps, when it does not) is the recommender-side counterpart to LongMemEval's findings. Read first: LongMemEval.
 - **Mohit Bansal, UNC Chapel Hill** — LoCoMo co-author; long-context conversational memory. Useful if your statement leans toward LLM memory labs. Read first: LoCoMo.
 - **Yongfeng Zhang, Rutgers** — A-Mem co-author; memory systems for LLM agents and recommendation. Bridges your Long Memory paper and your agent work in one lab. Read first: A-Mem.
 - **Joseph Gonzalez and Ion Stoica, UC Berkeley** — MemGPT co-authors; systems for LLM memory and serving. A systems-leaning fit if the efficiency angle (quality per event read) becomes central. Read first: MemGPT.
-- **Wang-Cheng Kang** — SASRec first author, now in industry research; not a PhD advisor target, but his later work on generative recommendation is worth tracking for related work.
-- **Amit Sharma, Microsoft Research** — HORIZON co-author; long-horizon user modeling benchmarks. Industry lab, so treat as a collaborator/letter-adjacent contact later, not an advisor. Read first: HORIZON.
-- **Fuli Feng (USTC) and Weinan Zhang (Shanghai Jiao Tong)** — AutoMR and RecMem/ReLLa lines. Strongest technical competitors to your claim; outside the US cycle, so they anchor your related work and reviewer-proofing rather than your application list. Read first: AutoMR, RecMem.
+- **Wang-Cheng Kang** — SASRec first author, now in industry research; his later work on generative recommendation is worth tracking for related work.
+- **Amit Sharma, Microsoft Research** — HORIZON co-author; long-horizon user modeling benchmarks. Industry lab, so treat as a research contact later. Read first: HORIZON.
+- **Fuli Feng (USTC) and Weinan Zhang (Shanghai Jiao Tong)** — AutoMR and RecMem/ReLLa lines. Strongest technical competitors to your claim; they anchor your related work and reviewer-proofing. Read first: AutoMR, RecMem.
 
 For each name, the Month 1-3 task is the same: confirm current lab and recent papers, note the one result of yours that would interest them, and record it in the goal workspace. Fifteen to twenty verified names is the target before any email is drafted.
 
