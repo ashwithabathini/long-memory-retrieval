@@ -22,4 +22,6 @@ Next: training the ranker on memory-selected inputs, seed checks, and a longer-h
 
 Building toward a PhD in personalized AI systems, one honest experiment at a time.
 
+Code, data protocol, and full results are public: https://github.com/ashwithabathini/long-memory-retrieval
+
 #MachineLearning #RecommenderSystems #Research #PhDJourney #Personalization

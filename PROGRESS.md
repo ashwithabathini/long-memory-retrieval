@@ -23,6 +23,11 @@ This log is the running record of the research. Detailed numbers live in the lin
 - Amazon Beauty replication (primary n=709, secondary n=2,716): 20 MMR-selected events beat full history under both rankers (+1.41pp SASRec, +1.55pp similarity). Amazon histories are short (median 28), so larger budgets saturate and the long-history threshold test is underpowered there.
 - Full report: `WEEK2_REPORT.md`. Tests: 13/13 passing.
 
+## 2026-12-19 — Published
+
+- Repository published: https://github.com/ashwithabathini/long-memory-retrieval
+- Shajahan Mohammed invited as collaborator (Write access).
+
 ## In progress — Week 3: v3 robustness
 
 - Memory-augmented SASRec training (train on selected subsets) to remove the train/test input-distribution caveat.
@@ -31,6 +36,6 @@ This log is the running record of the research. Detailed numbers live in the lin
 
 ## Next milestones
 
-- Workshop draft (4 pages) once v2 robustness checks land.
-- arXiv preprint after v2.
+- Workshop draft (4 pages) once v3 robustness checks land.
+- arXiv preprint after v3.
 - Workshop submission in 2027; PhD applications targeted for the Fall 2028 cycle.
