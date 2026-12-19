@@ -27,6 +27,7 @@ This log is the running record of the research. Detailed numbers live in the lin
 
 - Repository published: https://github.com/ashwithabathini/long-memory-retrieval
 - Shajahan Mohammed invited as collaborator (Write access).
+- LinkedIn milestone post published: https://www.linkedin.com/feed/update/urn:li:share:7540134365817774081/ (chart attached, Shajahan mentioned and invited as post collaborator).
 
 ## In progress — Week 3: v3 robustness
 
